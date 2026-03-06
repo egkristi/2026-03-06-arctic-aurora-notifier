@@ -1,0 +1,13 @@
+{
+  "name": "2026-03-06-arctic-aurora-notifier",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Sonifies northern lights forecasts for remote workers. (Small Node.js CLI tool with sample data processing.)",
+  "bin": {
+    "2026-03-06-arctic-aurora-notifier": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "license": "MIT"
+}
