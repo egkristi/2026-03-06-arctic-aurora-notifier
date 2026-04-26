@@ -1,1 +1,2 @@
-rich
+# No external dependencies — uses only Python stdlib
+# (urllib, json, argparse, datetime)

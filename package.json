@@ -1,13 +1,18 @@
 {
-  "name": "2026-03-06-arctic-aurora-notifier",
-  "version": "0.1.0",
+  "name": "arctic-aurora-notifier",
+  "version": "1.0.0",
   "type": "module",
-  "description": "Sonifies northern lights forecasts for remote workers. (Small Node.js CLI tool with sample data processing.)",
+  "description": "Real-time aurora / KP-index notifier using NOAA Space Weather data",
   "bin": {
-    "2026-03-06-arctic-aurora-notifier": "src/index.js"
+    "aurora-node": "src/aurora.js"
   },
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/aurora.js current",
+    "forecast": "node src/aurora.js forecast",
+    "current": "node src/aurora.js current"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   },
   "license": "MIT"
 }
