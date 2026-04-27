@@ -1,18 +1,19 @@
 {
   "name": "arctic-aurora-notifier",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
-  "description": "Real-time aurora / KP-index notifier using NOAA Space Weather data",
+  "description": "Multi-source aurora borealis monitoring tool using NOAA SWPC, DSCOVR, OVATION, and MET Norway data",
   "bin": {
     "aurora-node": "src/aurora.js"
   },
   "scripts": {
     "start": "node src/aurora.js current",
+    "current": "node src/aurora.js current",
     "forecast": "node src/aurora.js forecast",
-    "current": "node src/aurora.js current"
+    "report": "node src/aurora.js report Tromsø"
   },
   "engines": {
     "node": ">=18.0.0"
   },
-  "license": "MIT"
+  "license": "AGPL-3.0-or-later"
 }
